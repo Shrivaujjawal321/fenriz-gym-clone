@@ -1,0 +1,9 @@
+
+{
+  "name": "Fenriz Gym Clone",
+  "description": "A dark, modern martial arts gym website clone featuring AI-powered search, image generation, and live voice training assistants.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
